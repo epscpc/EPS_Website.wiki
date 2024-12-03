@@ -25,7 +25,7 @@ Hello `{{ REQUESTER }}`,
 
 Your edit request was declined, as the request does not contain a valid URL on ElginParkSecondary.com.
 
-Please send us a new edit request with the correct URL. Mention request {{ REQUEST_ID }}.
+Please send us a new edit request with the correct URL. Mention request `{{ REQUEST_ID }}`.
 
 `{{ YOUR_NAME }}`
 On behalf of the Elgin Park Computer Programming Club
